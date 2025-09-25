@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ORB_SLAM3</name>
+  <version>1.0.0</version>
+  <description>
+     ORB_SLAM3: A Versatile Visual SLAM solution (ROS Wrapper)
+  </description>
+
+  <!-- 原作者信息 -->
+  <author>Carlos Campos, Richard Elvira, Juan J. Gomez, Jose M.M. Montiel, Juan D. Tardos</author>
+  
+  <!-- 您的维护者信息 (请替换成您自己的) -->
+  <maintainer email="2252697@tongji.edu.cn">Chen</maintainer>
+
+  <license>GPLv3</license>
+
+  <!-- 构建工具依赖，对于Catkin包这是必须的 -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- 编译和运行时都需要的依赖 (根据您的manifest.xml) -->
+  <depend>roscpp</depend>
+  <depend>tf</depend>
+  <depend>sensor_msgs</depend>
+  <depend>image_transport</depend>
+  <depend>cv_bridge</depend>
+
+</package>
+
+
