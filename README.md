@@ -1,5 +1,8 @@
 # ORB-SLAM3
 
+### catkinize
+将项目进行了改编，包括更新头文件路径和ros编译脚本，使项目可以使用ros最新的catkin_make执行全部编译流程
+
 ### V1.0, December 22th, 2021
 **Authors:** Carlos Campos, Richard Elvira, Juan J. Gómez Rodríguez, [José M. M. Montiel](http://webdiis.unizar.es/~josemari/), [Juan D. Tardos](http://webdiis.unizar.es/~jdtardos/).
 
